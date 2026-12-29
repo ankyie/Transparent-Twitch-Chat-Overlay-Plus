@@ -945,7 +945,9 @@ function viewSettings() {
       R('Detection rate', C.seg('hoverPollMs', [[20, 'Instant'], [40, 'Balanced'], [100, 'Battery saver']], 'num'), { hint: 'How often the cursor position is checked' }))}
     ${card('App', '',
       R('Pop-up notices on overlays', C.toggle('showToasts'), { hint: 'Short confirmation when you use a shortcut' }) +
-      R('Start in the tray', C.toggle('startHidden'), { hint: "Launch without opening this window (overlays still appear)" }))}
+      R('Start in the tray', C.toggle('startHidden'), { hint: "Launch without opening this window (overlays still appear)" }) +
+      R('Stay above "always on top" games', C.toggle('keepAboveGames'), { hint: 'Some borderless games (e.g. Cyberpunk 2077) push themselves above everything when focused. This puts the overlays back on top' }) +
+      R('…also over exclusive fullscreen', C.toggle('keepAboveExclusive'), { hint: 'Off: games in real Fullscreen mode stay above the overlays. On: overlays are forced over them too, which makes many games drop out of fullscreen (minimise)' }))}
     ${card('Data', 'Everything is stored locally — nothing leaves your PC except the connection to Twitch & emote providers.',
       R('Data folder', `<code style="font-size:12px;color:var(--muted);word-break:break-all">${esc(st.dataDir)}</code><button type="button" class="btn sm" id="open-data">Open</button>`) +
       R('Backup', `<button type="button" class="btn sm" id="copy-config">${I.copy}Copy config to clipboard</button>`, { hint: 'config.json in the data folder is the full backup' }))}

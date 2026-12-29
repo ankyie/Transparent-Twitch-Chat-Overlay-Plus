@@ -42,6 +42,8 @@ pub fn default_settings() -> Value {
         "startHidden": false,
         "hoverPollMs": 40,
         "ignoreHiddenCursor": true,
+        "keepAboveGames": true,
+        "keepAboveExclusive": false,
         "activeLayout": null,
         "dimmed": false,
         "shortcuts": {

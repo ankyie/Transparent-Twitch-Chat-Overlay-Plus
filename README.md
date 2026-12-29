@@ -65,6 +65,8 @@ All shortcuts can be changed in **Settings**. If another app already uses one, S
 ## Notes
 
 * Games in **exclusive fullscreen** draw over everything. Use *borderless* or *windowed* mode.
+* Some borderless games (Cyberpunk 2077, for example) force themselves on top when focused. TTCO Plus puts the overlays
+  back above them. You can turn this off under **Settings → App → Stay above "always on top" games**.
 * Some sites (twitch.tv itself, for example) refuse to load inside a web-widget overlay.
 * Network services used: Twitch IRC (chat), recent-messages.robotty.de (history), api.ivr.fi (badges), 7tv.io,
   betterttv.net and frankerfacez.com (emotes), and Google Fonts if you pick one.
@@ -97,6 +99,7 @@ src-tauri/src/
   ops.rs             overlay / layout / toggle operations
   windows.rs         window creation, sync, geometry
   hover.rs           cursor polling for hover fade
+  zorder.rs          keeps overlays above games that force themselves on top
   shortcuts.rs       global hotkeys
   tray.rs            tray icon + menu
   localfile.rs       loopback server for local HTML widgets

@@ -5,6 +5,7 @@ mod ops;
 mod shortcuts;
 mod tray;
 mod windows;
+mod zorder;
 
 use config::AppState;
 use serde_json::Value;
@@ -202,6 +203,7 @@ pub fn run() {
                 eprintln!("[ttco] shortcut problems: {errors}");
             }
             hover::start(handle.clone());
+            zorder::start(handle.clone());
             config::start_saver(handle.clone());
 
             // Safety net: if the manager page fails to report ready, show it anyway.
