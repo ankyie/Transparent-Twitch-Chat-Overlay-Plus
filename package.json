@@ -1,7 +1,7 @@
 {
   "name": "ttco-plus",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Transparent Twitch chat overlay for games (Tauri 2 + WebView2)",
   "license": "GPL-3.0-or-later",
   "scripts": {
